@@ -25,7 +25,7 @@ jobs:
     name: Lint / `pre-commit`
     needs: should-run
     if: fromJSON(needs.should-run.outputs.should-run)
-    container: techneg/ci-pre-commit:v2.5.59@sha256:4505383bab3fa7aebac4a0d6be158cfef794a46e5d687e3c0504fed86aaef174
+    container: techneg/ci-pre-commit:v2.5.74@sha256:0461e7deaa1e9c0e45a883e13aaf0f0d88b78ce171b0ebe923d5d3f8b708a9da
     permissions:
       contents: read
     runs-on: ubuntu-latest
